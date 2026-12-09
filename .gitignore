@@ -1,0 +1,25 @@
+# Whitelist: ignore everything, then allow only the code files we want.
+/*
+!/.gitignore
+!/README.md
+!/experiments/
+!/submission/
+
+/experiments/*
+!/experiments/*.py
+!/experiments/full_notebook.ipynb
+!/experiments/project1_report.ipynb
+!/experiments/results/
+/experiments/results/*
+!/experiments/results/*.json
+
+/submission/*
+!/submission/s3865443_project1_model.keras
+!/submission/s3865443_project1_reduced_notebook.ipynb
+
+# Never commit data or local junk
+*.npz
+*.npy
+.DS_Store
+__pycache__/
+.venv/
